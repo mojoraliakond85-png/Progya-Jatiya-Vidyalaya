@@ -1,0 +1,9 @@
+{
+  "name": "Pragya Jatiya Vidyalaya",
+  "short_name": "Pragya Vidyalaya",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1e3a8a"
+}
